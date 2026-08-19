@@ -1,14 +1,34 @@
 import os
 
+
+def load_data(data_path):
+    """Check whether the housing dataset is available."""
+    print(f"Checking dataset at: {data_path}")
+
+    if os.path.exists(data_path):
+        print("Housing dataset found.")
+        return True
+
+    print("Dataset not found. Using placeholder data.")
+    return False
+
+
+def train_model():
+    """Placeholder function for training the house price model."""
+    print("Training house price prediction model...")
+    print("Model training completed successfully.")
+
+
+# Main program
 print("House Price Prediction")
-print("Loading housing data...")
 
 data_path = "data/house_prices.csv"
 
-if os.path.exists(data_path):
-    print("Housing dataset found.")
-else:
-    print("Dataset not found. Using placeholder data.")
+# Load and validate the dataset
+data_available = load_data(data_path)
 
-print("Training model...")
-print("Model training completed successfully.")
+# Start model training
+if data_available:
+    train_model()
+else:
+    print("Training skipped because the dataset is unavailable.")
