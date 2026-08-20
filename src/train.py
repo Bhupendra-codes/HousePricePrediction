@@ -20,7 +20,7 @@ def train_model():
 
 
 # Main program
-print("House Price Prediction")
+print("House Price Prediction - Data Preprocessing")
 
 data_path = "data/house_prices.csv"
 
